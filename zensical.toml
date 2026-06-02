@@ -49,7 +49,8 @@ nav = [
     ]},
     {Tutorials = [
         {"A Free Alternative to AI for Robust Web Scraping" = "tutorials/replacing_ai.md"},
-        {"Migrating from BeautifulSoup" = "tutorials/migrating_from_beautifulsoup.md"}
+        {"Migrating from BeautifulSoup" = "tutorials/migrating_from_beautifulsoup.md"},
+        {"Building a Domain Corpus" = "tutorials/domain_corpus_extraction.md"}
     ]},
     {Development = [
         {"API Reference" = [
